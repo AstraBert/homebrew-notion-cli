@@ -3,7 +3,7 @@ cask "notion-cli" do
   name "notion-cli"
   desc ""
   homepage ""
-  version "0.2.0"
+  version "0.3.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "notion-cli" do
   on_macos do
     on_intel do
       url "https://github.com/AstraBert/notion-cli/releases/download/v#{version}/notion-cli_#{version}_darwin_amd64.tar.gz"
-      sha256 "f5317d0b7983d1260dd25c4fabc714693ea9aa5d6ee83fadeaf73a7b9e92ade6"
+      sha256 "d8cc92118ddd87c8b8ec692fd1e1591130ccb83f3e3d2c4ccdb5e2a1c3b92818"
     end
     on_arm do
       url "https://github.com/AstraBert/notion-cli/releases/download/v#{version}/notion-cli_#{version}_darwin_arm64.tar.gz"
-      sha256 "988422204da03cb8c1162509c965283da3edf7083712dee28097d19b89803c07"
+      sha256 "39ec8851c9817fc236012a7f0ac08ca5f8bbf55975a0627a7038097349e96b4a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/AstraBert/notion-cli/releases/download/v#{version}/notion-cli_#{version}_linux_amd64.tar.gz"
-      sha256 "e90361c6339ed773ba2fb95371d085d9622a0984d5755bfd876531f958a8dcbe"
+      sha256 "11727b3cc966afebf6d8423cd93e842e35e40818268c5ea5a0d06acb3489e19d"
     end
     on_arm do
       url "https://github.com/AstraBert/notion-cli/releases/download/v#{version}/notion-cli_#{version}_linux_arm64.tar.gz"
-      sha256 "ec7c0318498164cd66440115bcb42bfb553c53ec90f82c8cb5c18460797fa4d0"
+      sha256 "2446f8cb41bcbbd1fdac15fb43cf1aee123622ec85c7fc5bac7240eede751327"
     end
   end
 
